@@ -17,37 +17,25 @@ This is an older personal project that I built during my second year as an Andro
 
 ## Demo
 
-Short gameplay clip (GIF):
+<p align="center">
+  <img src="assets/demo/demo-sky.gif" alt="Sky Bet Crash demo" width="280" />
+</p>
 
-![Sky Bet Crash gameplay](assets/demo/demo-sky.gif)
+The demo shows a short gameplay loop: movement, obstacles, and a crash transition.
 
 ## Screenshots
 
-In-repo assets:
-
-| File | What it shows |
-| --- | --- |
-| `assets/screenshots/start.jpg` | Start / entry screen |
-| `assets/screenshots/game_l1.jpg` | Gameplay level 1 |
-| `assets/screenshots/game_l2.jpg` | Gameplay level 2 |
-| `assets/screenshots/pause.jpg` | Pause overlay |
-| `assets/screenshots/settings.jpg` | Settings (music / sound) |
-| `assets/screenshots/profile.jpg` | Profile / pilot selection |
-| `assets/screenshots/game_over.jpg` | Game over |
-
-Preview:
-
-<p>
-  <img src="assets/screenshots/start.jpg" width="240" alt="Start screen" />
-  <img src="assets/screenshots/game_l1.jpg" width="240" alt="Gameplay level 1" />
-  <img src="assets/screenshots/game_l2.jpg" width="240" alt="Gameplay level 2" />
+<p align="center">
+  <img src="assets/screenshots/start.jpg" alt="Start screen" width="220" />
+  <img src="assets/screenshots/game_l1.jpg" alt="Gameplay level 1" width="220" />
+  <img src="assets/screenshots/game_l2.jpg" alt="Gameplay level 2" width="220" />
 </p>
 
-<p>
-  <img src="assets/screenshots/pause.jpg" width="240" alt="Pause" />
-  <img src="assets/screenshots/settings.jpg" width="240" alt="Settings" />
-  <img src="assets/screenshots/profile.jpg" width="240" alt="Profile" />
-  <img src="assets/screenshots/game_over.jpg" width="240" alt="Game over" />
+<p align="center">
+  <img src="assets/screenshots/pause.jpg" alt="Pause" width="220" />
+  <img src="assets/screenshots/settings.jpg" alt="Settings" width="220" />
+  <img src="assets/screenshots/profile.jpg" alt="Profile" width="220" />
+  <img src="assets/screenshots/game_over.jpg" alt="Game over" width="220" />
 </p>
 
 ## Gameplay And Engineering Notes
