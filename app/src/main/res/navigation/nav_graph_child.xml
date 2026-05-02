@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph_child"
+    app:startDestination="@id/mainFragment">
+
+    <fragment
+        android:id="@+id/mainFragment"
+        android:name="com.skybet.crash.ui.main_fragment.MainFragment"
+        android:label="fragment_main"
+        tools:layout="@layout/fragment_main" >
+    </fragment>
+    <fragment
+        android:id="@+id/pauseFragment"
+        android:name="com.skybet.crash.ui.pause.PauseFragment"
+        android:label="fragment_pause"
+        tools:layout="@layout/fragment_pause" >
+        <action
+            android:id="@+id/action_pauseFragment_to_settingsFragment"
+            app:destination="@id/settingsFragment"
+            app:enterAnim="@anim/in_right"
+            app:exitAnim="@anim/out_left"
+            app:popEnterAnim="@anim/in_left"
+            app:popExitAnim="@anim/out_right"/>
+        <action
+            android:id="@+id/action_pauseFragment_self"
+            app:destination="@id/pauseFragment"
+            app:enterAnim="@anim/in_right"
+            app:exitAnim="@anim/out_left"
+            app:popEnterAnim="@anim/in_left"
+            app:popExitAnim="@anim/out_right"/>
+    </fragment>
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.skybet.crash.ui.settings.SettingsFragment"
+        android:label="fragment_settings"
+        tools:layout="@layout/fragment_settings" />
+    <fragment
+        android:id="@+id/gameOverFragment"
+        android:name="com.skybet.crash.ui.game_over.GameOverFragment"
+        android:label="fragment_game_over"
+        tools:layout="@layout/fragment_game_over" >
+        <action
+            android:id="@+id/action_gameOverFragment_to_mainFragment"
+            app:destination="@id/mainFragment"
+            app:enterAnim="@anim/in_left"
+            app:exitAnim="@anim/out_right"
+            app:popEnterAnim="@anim/in_right"
+            app:popExitAnim="@anim/out_left"/>
+    </fragment>
+    <fragment
+        android:id="@+id/nextLevelOrTryAgainFragment"
+        android:name="com.skybet.crash.ui.next_level_or_try_again.NextLevelOrTryAgainFragment"
+        android:label="fragment_next_level_or_try_again"
+        tools:layout="@layout/fragment_next_level_or_try_again" >
+        <action
+            android:id="@+id/action_nextLevelOrTryAgainFragment_to_mainFragment"
+            app:destination="@id/mainFragment"
+            app:enterAnim="@anim/in_left"
+            app:exitAnim="@anim/out_right"
+            app:popEnterAnim="@anim/in_right"
+            app:popExitAnim="@anim/out_left"/>
+    </fragment>
+</navigation>

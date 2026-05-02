@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/black_50"
+    android:clickable="true"
+    android:focusable="true"
+    tools:context=".ui.settings.SettingsFragment">
+    
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:id="@+id/settings_layout"
+        android:layout_width="239dp"
+        android:layout_height="242dp"
+        android:layout_gravity="center"
+        android:visibility="visible"
+        android:orientation="vertical"
+        android:background="@drawable/back_setting_menu">
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/music"
+            android:textAllCaps="true"
+            android:layout_marginTop="40dp"
+            android:layout_marginStart="40dp"
+            android:textAppearance="@style/Koulen_regular.16sp.White"/>
+
+        <Switch
+            android:id="@+id/switch_music"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:thumb="@drawable/ic_thumb"
+            android:track="@drawable/back_setting_menu"
+            android:textOn="ON"
+            android:textOff="OFF"
+            android:showText="true"
+            android:layout_marginStart="40dp"
+            tools:ignore="UseSwitchCompatOrMaterialXml" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/volume"
+            android:textAllCaps="true"
+            android:layout_marginTop="10dp"
+            android:layout_marginStart="40dp"
+            android:textAppearance="@style/Koulen_regular.16sp.White"/>
+
+        <Switch
+            android:id="@+id/switch_volume"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:track="@drawable/back_setting_menu"
+            android:thumb="@drawable/ic_thumb"
+            android:textOn="ON"
+            android:textOff="OFF"
+            android:showText="true"
+            android:layout_marginStart="40dp"
+            tools:ignore="UseSwitchCompatOrMaterialXml" />
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+    
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/button_back"
+        android:layout_width="135dp"
+        android:layout_height="60dp"
+        android:layout_gravity="center|bottom"
+        android:layout_marginBottom="80dp"
+        android:background="@drawable/selector_back_button"
+        android:gravity="center"
+        android:visibility="visible"
+        android:text="@string/back"
+        android:textAppearance="@style/Koulen_regular.16sp.Black"
+        android:textStyle="bold" />
+
+</FrameLayout>
