@@ -18,7 +18,7 @@ This is an older personal project that I built during my second year as an Andro
 ## Demo
 
 <p align="center">
-  <img src="assets/demo/demo-sky.gif" alt="Sky Bet Crash demo" width="280" />
+  <img src="assets/demo/demo-sky-new.gif" alt="Sky Bet Crash demo" width="280" />
 </p>
 
 The demo shows a short gameplay loop: movement, obstacles, and a crash transition.
